@@ -1,0 +1,87 @@
+:root {
+  --primary-color: #9B177E;
+  --secondary-color: #E8988A;
+  --light-color: #FFEAD8;
+  --bg-color: #2A1458;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Times New Roman', Times, serif;
+  color: var(--light-color);
+}
+
+.card {
+  background-color: var(--light-color);
+  color: var(--bg-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  color: var(--bg-color);
+}
+
+.btn-danger {
+  background-color: #E74C3C;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #C0392B;
+}
+
+.btn-success {
+  background-color: var(--secondary-color);
+  border: none;
+  color: var(--bg-color);
+}
+
+.btn-success:hover {
+  background-color: var(--primary-color);
+  color: var(--light-color);
+}
+
+.table {
+  background-color: var(--light-color);
+  color: var(--bg-color);
+}
+
+.table thead {
+  background-color: var(--primary-color);
+  color: var(--light-color);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f9dede;
+}
+
+input, select {
+  background-color: #fff;
+  border: 1px solid var(--secondary-color);
+  color: var(--bg-color);
+}
+
+input::placeholder, select {
+  color: #777;
+}
+
+h3, h5, p, label {
+  color: var(--light-color);
+}
+
+.modal-content {
+  background-color: var(--light-color);
+  color: var(--bg-color);
+}
+
+.btn-close {
+  filter: invert(1);
+}
